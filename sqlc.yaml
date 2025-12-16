@@ -1,0 +1,10 @@
+version: "2"
+sql:
+  - engine: "postgresql"
+    queries: "internal/modules/user/queries"
+    schema: "migrations"
+    gen:
+      go:
+        package: "userdb"
+        out: "internal/generated/userdb"
+

@@ -1,0 +1,13 @@
+.env
+.env.*
+tmp/
+bin/
+api
+*.log
+*.out
+*.test
+*.sqlite
+.DS_Store
+.vscode/
+.idea/
+coverage/
